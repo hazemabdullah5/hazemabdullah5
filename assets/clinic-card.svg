@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Featured project: Ghaf Grove Clinic Assistant">
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062A33"/><stop offset="1" stop-color="#04342C"/></linearGradient></defs>
+<style>
+.kicker{font:600 13px 'Segoe UI',system-ui,Arial,sans-serif;fill:#5DCAA5;letter-spacing:1.5px}
+.title{font:700 30px 'Segoe UI',system-ui,Arial,sans-serif;fill:#fff}
+.desc{font:400 16px 'Segoe UI',system-ui,Arial,sans-serif;fill:#B5D4F4}
+.big{font:700 34px 'Segoe UI',system-ui,Arial,sans-serif;fill:#9FE1CB}
+.lbl{font:600 14px 'Segoe UI',system-ui,Arial,sans-serif;fill:#ffffff}
+.sub{font:400 13px 'Segoe UI',system-ui,Arial,sans-serif;fill:#85B7EB}
+.chip{font:500 12.5px 'Cascadia Code','Consolas','Courier New',monospace;fill:#9FE1CB}
+</style>
+<rect width="1000" height="330" rx="18" fill="url(#bg2)"/>
+<circle cx="952" cy="48" r="6" fill="#5DCAA5"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="938" y="53" text-anchor="end" class="sub">live on Azure</text>
+<text x="40" y="50" class="kicker">FEATURED PROJECT</text>
+<text x="40" y="86" class="title">Ghaf Grove Clinic Assistant</text>
+<text x="40" y="112" class="desc">Bilingual (Arabic / English) AI agent for a clinic: cited answers, safe emergencies, confirmed bookings</text>
+<rect x="40" y="124" width="73" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="77" y="141.5" class="chip" text-anchor="middle">Python</text><rect x="121.19999999999999" y="124" width="98" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="170" y="141.5" class="chip" text-anchor="middle">LangGraph</text><rect x="227.0" y="124" width="73" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="264" y="141.5" class="chip" text-anchor="middle">Gemini</text><rect x="308.2" y="124" width="73" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="345" y="141.5" class="chip" text-anchor="middle">bge-m3</text><rect x="389.4" y="124" width="90" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="434" y="141.5" class="chip" text-anchor="middle">ChromaDB</text><rect x="487.0" y="124" width="81" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="528" y="141.5" class="chip" text-anchor="middle">FastAPI</text><rect x="576.4" y="124" width="73" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="613" y="141.5" class="chip" text-anchor="middle">Docker</text><rect x="657.5999999999999" y="124" width="65" height="26" rx="13" fill="#04342C" stroke="#5DCAA5" stroke-opacity=".6"/><text x="690" y="141.5" class="chip" text-anchor="middle">Azure</text>
+<g opacity="0" transform="translate(0,12)">
+<animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.3s" dur="0.6s" fill="freeze"/>
+<rect x="40" y="170" width="212" height="118" rx="12" fill="#0B2540" stroke="#1D9E75" stroke-opacity=".5"/>
+<text x="58" y="218" class="big">100%</text>
+<text x="58" y="246" class="lbl">retrieval accuracy</text>
+<text x="58" y="270" class="sub">90% → 100%</text></g><g opacity="0" transform="translate(0,12)">
+<animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.55s" dur="0.6s" fill="freeze"/>
+<rect x="268" y="170" width="212" height="118" rx="12" fill="#0B2540" stroke="#1D9E75" stroke-opacity=".5"/>
+<text x="286" y="218" class="big">4/4</text>
+<text x="286" y="246" class="lbl">emergencies flagged</text>
+<text x="286" y="270" class="sub">0/50 false alarms</text></g><g opacity="0" transform="translate(0,12)">
+<animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.8s" dur="0.6s" fill="freeze"/>
+<rect x="496" y="170" width="212" height="118" rx="12" fill="#0B2540" stroke="#1D9E75" stroke-opacity=".5"/>
+<text x="514" y="218" class="big">0</text>
+<text x="514" y="246" class="lbl">LLM calls for small talk</text>
+<text x="514" y="270" class="sub">1 call for FAQs</text></g><g opacity="0" transform="translate(0,12)">
+<animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="1.05s" dur="0.6s" fill="freeze"/>
+<rect x="724" y="170" width="212" height="118" rx="12" fill="#0B2540" stroke="#1D9E75" stroke-opacity=".5"/>
+<text x="742" y="218" class="big">UAE</text>
+<text x="742" y="246" class="lbl">Azure North region</text>
+<text x="742" y="270" class="sub">API + web widget</text></g>
+</svg>
